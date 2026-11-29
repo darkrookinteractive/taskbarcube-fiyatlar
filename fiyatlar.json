@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T15:47:10.868Z",
+ "guncelleme": "2026-11-29T22:32:25.026Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -57,7 +57,7 @@
   },
   {
    "ad": "Blazing Helmet 65%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Blazing Necklace 65%",
@@ -217,7 +217,7 @@
   },
   {
    "ad": "Divine Gloves 100%",
-   "fiyat": "$0.28"
+   "fiyat": "$0.23"
   },
   {
    "ad": "Divine Necklace 100%",
@@ -225,7 +225,7 @@
   },
   {
    "ad": "Divine Pants 100%",
-   "fiyat": "$0.30"
+   "fiyat": "$0.28"
   },
   {
    "ad": "Divine Ring 100%",
@@ -233,7 +233,7 @@
   },
   {
    "ad": "Divine Sword 100%",
-   "fiyat": "$2.39"
+   "fiyat": "$4.78"
   },
   {
    "ad": "Dragonforged Boots 80%",
@@ -505,7 +505,7 @@
   },
   {
    "ad": "Seraphic Necklace 90%",
-   "fiyat": "$0.07"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Seraphic Pants 90%",
@@ -685,7 +685,7 @@
   },
   {
    "ad": "Titan Necklace 70%",
-   "fiyat": "$0.08"
+   "fiyat": "$0.06"
   },
   {
    "ad": "Titan Pants 70%",
