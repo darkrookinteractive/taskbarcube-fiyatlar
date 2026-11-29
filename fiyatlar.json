@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T06:12:17.442Z",
+ "guncelleme": "2026-11-29T15:47:10.868Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -17,7 +17,7 @@
   },
   {
    "ad": "Arcane Gloves 60%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Arcane Helmet 60%",
@@ -101,7 +101,7 @@
   },
   {
    "ad": "Celestial Pants 85%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Celestial Ring 85%",
@@ -294,10 +294,6 @@
   {
    "ad": "Eternal Necklace 95%",
    "fiyat": "$0.12"
-  },
-  {
-   "ad": "Eternal Pants 95%",
-   "fiyat": "$0.06"
   },
   {
    "ad": "Eternal Ring 95%",
@@ -501,7 +497,7 @@
   },
   {
    "ad": "Seraphic Gloves 90%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Seraphic Helmet 90%",
@@ -557,7 +553,7 @@
   },
   {
    "ad": "Shadow Sword 50%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Starforged Boots 55%",
@@ -621,7 +617,7 @@
   },
   {
    "ad": "Stormborn Pants 75%",
-   "fiyat": "$0.09"
+   "fiyat": "$0.07"
   },
   {
    "ad": "Stormborn Ring 75%",
