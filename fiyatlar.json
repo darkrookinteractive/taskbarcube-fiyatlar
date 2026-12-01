@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-30T15:12:13.259Z",
+ "guncelleme": "2026-12-01T05:59:43.015Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -17,7 +17,7 @@
   },
   {
    "ad": "Arcane Gloves 60%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Arcane Helmet 60%",
@@ -37,7 +37,7 @@
   },
   {
    "ad": "Arcane Sword 60%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Blazing Boots 65%",
@@ -53,11 +53,11 @@
   },
   {
    "ad": "Blazing Gloves 65%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Blazing Helmet 65%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Blazing Necklace 65%",
@@ -185,7 +185,7 @@
   },
   {
    "ad": "Crimson Helmet 40%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Crimson Necklace 40%",
@@ -205,31 +205,27 @@
   },
   {
    "ad": "Divine Boots 100%",
-   "fiyat": "$0.25"
+   "fiyat": "$0.28"
   },
   {
    "ad": "Divine Bracelet 100%",
-   "fiyat": "$7.65"
+   "fiyat": "$7.64"
   },
   {
    "ad": "Divine Chestplate 100%",
-   "fiyat": "$0.23"
+   "fiyat": "$0.26"
   },
   {
    "ad": "Divine Gloves 100%",
    "fiyat": "$0.23"
   },
   {
-   "ad": "Divine Helmet 100%",
-   "fiyat": "$0.23"
-  },
-  {
    "ad": "Divine Necklace 100%",
-   "fiyat": "$2.59"
+   "fiyat": "$2.60"
   },
   {
    "ad": "Divine Pants 100%",
-   "fiyat": "$0.28"
+   "fiyat": "$0.55"
   },
   {
    "ad": "Divine Ring 100%",
@@ -245,7 +241,7 @@
   },
   {
    "ad": "Dragonforged Bracelet 80%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Dragonforged Chestplate 80%",
@@ -301,7 +297,7 @@
   },
   {
    "ad": "Eternal Ring 95%",
-   "fiyat": "$0.13"
+   "fiyat": "$0.15"
   },
   {
    "ad": "Eternal Sword 95%",
@@ -325,7 +321,7 @@
   },
   {
    "ad": "Golden Helmet 30%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Golden Necklace 30%",
@@ -509,7 +505,7 @@
   },
   {
    "ad": "Seraphic Necklace 90%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Seraphic Pants 90%",
@@ -557,7 +553,7 @@
   },
   {
    "ad": "Shadow Sword 50%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Starforged Boots 55%",
@@ -573,7 +569,7 @@
   },
   {
    "ad": "Starforged Gloves 55%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Starforged Helmet 55%",
@@ -589,7 +585,7 @@
   },
   {
    "ad": "Starforged Ring 55%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Starforged Sword 55%",
@@ -669,7 +665,7 @@
   },
   {
    "ad": "Titan Boots 70%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.06"
   },
   {
    "ad": "Titan Bracelet 70%",
