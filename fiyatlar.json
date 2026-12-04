@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T13:39:43.917Z",
+ "guncelleme": "2026-12-04T21:51:06.343Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -33,7 +33,7 @@
   },
   {
    "ad": "Arcane Ring 60%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Arcane Sword 60%",
@@ -41,7 +41,7 @@
   },
   {
    "ad": "Blazing Boots 65%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Blazing Bracelet 65%",
@@ -69,7 +69,7 @@
   },
   {
    "ad": "Blazing Ring 65%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Blazing Sword 65%",
@@ -233,7 +233,7 @@
   },
   {
    "ad": "Divine Sword 100%",
-   "fiyat": "$4.75"
+   "fiyat": "$0.34"
   },
   {
    "ad": "Dragonforged Boots 80%",
@@ -293,7 +293,7 @@
   },
   {
    "ad": "Eternal Necklace 95%",
-   "fiyat": "$0.09"
+   "fiyat": "$0.07"
   },
   {
    "ad": "Eternal Ring 95%",
@@ -493,7 +493,7 @@
   },
   {
    "ad": "Seraphic Chestplate 90%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Seraphic Gloves 90%",
@@ -609,7 +609,7 @@
   },
   {
    "ad": "Stormborn Helmet 75%",
-   "fiyat": "$0.09"
+   "fiyat": "$0.08"
   },
   {
    "ad": "Stormborn Necklace 75%",
