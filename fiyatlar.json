@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-04T21:51:06.343Z",
+ "guncelleme": "2026-12-05T03:25:14.575Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
   {
    "ad": "Arcane Boots 60%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Arcane Bracelet 60%",
@@ -13,7 +13,7 @@
   },
   {
    "ad": "Arcane Chestplate 60%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Arcane Gloves 60%",
@@ -21,15 +21,15 @@
   },
   {
    "ad": "Arcane Helmet 60%",
-   "fiyat": "$0.05"
-  },
-  {
-   "ad": "Arcane Necklace 60%",
    "fiyat": "$0.04"
   },
   {
+   "ad": "Arcane Necklace 60%",
+   "fiyat": "$0.03"
+  },
+  {
    "ad": "Arcane Pants 60%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Arcane Ring 60%",
@@ -49,7 +49,7 @@
   },
   {
    "ad": "Blazing Chestplate 65%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Blazing Gloves 65%",
@@ -65,7 +65,7 @@
   },
   {
    "ad": "Blazing Pants 65%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Blazing Ring 65%",
@@ -269,7 +269,7 @@
   },
   {
    "ad": "Dragonforged Sword 80%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Eternal Boots 95%",
@@ -277,7 +277,7 @@
   },
   {
    "ad": "Eternal Bracelet 95%",
-   "fiyat": "$0.53"
+   "fiyat": "$0.52"
   },
   {
    "ad": "Eternal Chestplate 95%",
@@ -321,7 +321,7 @@
   },
   {
    "ad": "Golden Helmet 30%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Golden Necklace 30%",
@@ -489,7 +489,7 @@
   },
   {
    "ad": "Seraphic Bracelet 90%",
-   "fiyat": "$0.50"
+   "fiyat": "$0.49"
   },
   {
    "ad": "Seraphic Chestplate 90%",
@@ -533,7 +533,7 @@
   },
   {
    "ad": "Shadow Gloves 50%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Shadow Helmet 50%",
@@ -557,7 +557,7 @@
   },
   {
    "ad": "Starforged Boots 55%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Starforged Bracelet 55%",
@@ -573,19 +573,19 @@
   },
   {
    "ad": "Starforged Helmet 55%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Starforged Necklace 55%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Starforged Pants 55%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Starforged Ring 55%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Starforged Sword 55%",
@@ -593,19 +593,19 @@
   },
   {
    "ad": "Stormborn Boots 75%",
-   "fiyat": "$0.11"
-  },
-  {
-   "ad": "Stormborn Bracelet 75%",
    "fiyat": "$0.09"
   },
   {
+   "ad": "Stormborn Bracelet 75%",
+   "fiyat": "$0.08"
+  },
+  {
    "ad": "Stormborn Chestplate 75%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Stormborn Gloves 75%",
-   "fiyat": "$0.19"
+   "fiyat": "$0.18"
   },
   {
    "ad": "Stormborn Helmet 75%",
@@ -613,7 +613,7 @@
   },
   {
    "ad": "Stormborn Necklace 75%",
-   "fiyat": "$0.07"
+   "fiyat": "$0.06"
   },
   {
    "ad": "Stormborn Pants 75%",
@@ -621,7 +621,7 @@
   },
   {
    "ad": "Stormborn Ring 75%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Stormborn Sword 75%",
@@ -669,19 +669,19 @@
   },
   {
    "ad": "Titan Bracelet 70%",
-   "fiyat": "$0.10"
+   "fiyat": "$0.08"
   },
   {
    "ad": "Titan Chestplate 70%",
-   "fiyat": "$0.10"
+   "fiyat": "$0.08"
   },
   {
    "ad": "Titan Gloves 70%",
-   "fiyat": "$0.09"
+   "fiyat": "$0.08"
   },
   {
    "ad": "Titan Helmet 70%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Titan Necklace 70%",
@@ -693,7 +693,7 @@
   },
   {
    "ad": "Titan Ring 70%",
-   "fiyat": "$0.11"
+   "fiyat": "$0.09"
   },
   {
    "ad": "Titan Sword 70%",
