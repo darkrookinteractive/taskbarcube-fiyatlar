@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T10:43:25.457Z",
+ "guncelleme": "2026-12-06T19:05:12.614Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -261,7 +261,7 @@
   },
   {
    "ad": "Dragonforged Pants 80%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Dragonforged Ring 80%",
@@ -273,7 +273,7 @@
   },
   {
    "ad": "Eternal Boots 95%",
-   "fiyat": "$0.10"
+   "fiyat": "$0.08"
   },
   {
    "ad": "Eternal Bracelet 95%",
@@ -281,7 +281,7 @@
   },
   {
    "ad": "Eternal Chestplate 95%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Eternal Gloves 95%",
@@ -597,7 +597,7 @@
   },
   {
    "ad": "Stormborn Bracelet 75%",
-   "fiyat": "$0.08"
+   "fiyat": "$0.06"
   },
   {
    "ad": "Stormborn Chestplate 75%",
@@ -609,7 +609,7 @@
   },
   {
    "ad": "Stormborn Helmet 75%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Stormborn Necklace 75%",
@@ -665,7 +665,7 @@
   },
   {
    "ad": "Titan Boots 70%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Titan Bracelet 70%",
@@ -697,7 +697,7 @@
   },
   {
    "ad": "Titan Sword 70%",
-   "fiyat": "$0.07"
+   "fiyat": "$0.06"
   },
   {
    "ad": "Worn Boots 10%",
