@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T10:20:32.242Z",
+ "guncelleme": "2026-12-07T23:58:16.291Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -185,7 +185,7 @@
   },
   {
    "ad": "Crimson Helmet 40%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Crimson Necklace 40%",
@@ -221,11 +221,11 @@
   },
   {
    "ad": "Divine Helmet 100%",
-   "fiyat": "$0.26"
+   "fiyat": "$0.25"
   },
   {
    "ad": "Divine Necklace 100%",
-   "fiyat": "$0.27"
+   "fiyat": "$0.21"
   },
   {
    "ad": "Divine Pants 100%",
@@ -237,11 +237,11 @@
   },
   {
    "ad": "Divine Sword 100%",
-   "fiyat": "$4.75"
+   "fiyat": "$4.76"
   },
   {
    "ad": "Dragonforged Boots 80%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Dragonforged Bracelet 80%",
@@ -265,7 +265,7 @@
   },
   {
    "ad": "Dragonforged Pants 80%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Dragonforged Ring 80%",
@@ -277,7 +277,7 @@
   },
   {
    "ad": "Eternal Boots 95%",
-   "fiyat": "$0.08"
+   "fiyat": "$0.07"
   },
   {
    "ad": "Eternal Bracelet 95%",
@@ -285,7 +285,7 @@
   },
   {
    "ad": "Eternal Chestplate 95%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Eternal Gloves 95%",
@@ -300,12 +300,16 @@
    "fiyat": "$0.07"
   },
   {
+   "ad": "Eternal Pants 95%",
+   "fiyat": "$0.09"
+  },
+  {
    "ad": "Eternal Ring 95%",
    "fiyat": "$0.07"
   },
   {
    "ad": "Eternal Sword 95%",
-   "fiyat": "$0.76"
+   "fiyat": "$0.77"
   },
   {
    "ad": "Golden Boots 30%",
@@ -325,7 +329,7 @@
   },
   {
    "ad": "Golden Helmet 30%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Golden Necklace 30%",
@@ -369,7 +373,7 @@
   },
   {
    "ad": "Mystic Pants 45%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Mystic Ring 45%",
@@ -385,7 +389,7 @@
   },
   {
    "ad": "Platinum Bracelet 35%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Platinum Chestplate 35%",
@@ -517,7 +521,7 @@
   },
   {
    "ad": "Seraphic Ring 90%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Seraphic Sword 90%",
@@ -589,7 +593,7 @@
   },
   {
    "ad": "Starforged Ring 55%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Starforged Sword 55%",
