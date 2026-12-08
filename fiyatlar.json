@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T23:58:16.291Z",
+ "guncelleme": "2026-12-08T10:46:11.096Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -205,7 +205,7 @@
   },
   {
    "ad": "Divine Boots 100%",
-   "fiyat": "$4.00"
+   "fiyat": "$0.29"
   },
   {
    "ad": "Divine Bracelet 100%",
@@ -213,7 +213,7 @@
   },
   {
    "ad": "Divine Chestplate 100%",
-   "fiyat": "$0.23"
+   "fiyat": "$0.17"
   },
   {
    "ad": "Divine Gloves 100%",
@@ -221,7 +221,7 @@
   },
   {
    "ad": "Divine Helmet 100%",
-   "fiyat": "$0.25"
+   "fiyat": "$0.21"
   },
   {
    "ad": "Divine Necklace 100%",
@@ -237,7 +237,7 @@
   },
   {
    "ad": "Divine Sword 100%",
-   "fiyat": "$4.76"
+   "fiyat": "$2.56"
   },
   {
    "ad": "Dragonforged Boots 80%",
@@ -289,7 +289,7 @@
   },
   {
    "ad": "Eternal Gloves 95%",
-   "fiyat": "$0.18"
+   "fiyat": "$0.17"
   },
   {
    "ad": "Eternal Helmet 95%",
@@ -305,7 +305,7 @@
   },
   {
    "ad": "Eternal Ring 95%",
-   "fiyat": "$0.07"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Eternal Sword 95%",
@@ -517,7 +517,7 @@
   },
   {
    "ad": "Seraphic Pants 90%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.11"
   },
   {
    "ad": "Seraphic Ring 90%",
@@ -629,7 +629,7 @@
   },
   {
    "ad": "Stormborn Ring 75%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Stormborn Sword 75%",
@@ -693,7 +693,7 @@
   },
   {
    "ad": "Titan Necklace 70%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Titan Pants 70%",
