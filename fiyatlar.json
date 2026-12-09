@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T22:14:47.751Z",
+ "guncelleme": "2026-12-09T06:59:14.797Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -85,7 +85,7 @@
   },
   {
    "ad": "Celestial Chestplate 85%",
-   "fiyat": "$0.13"
+   "fiyat": "$0.24"
   },
   {
    "ad": "Celestial Gloves 85%",
@@ -213,7 +213,7 @@
   },
   {
    "ad": "Divine Chestplate 100%",
-   "fiyat": "$0.17"
+   "fiyat": "$0.14"
   },
   {
    "ad": "Divine Gloves 100%",
@@ -221,7 +221,7 @@
   },
   {
    "ad": "Divine Helmet 100%",
-   "fiyat": "$0.21"
+   "fiyat": "$0.19"
   },
   {
    "ad": "Divine Necklace 100%",
@@ -617,7 +617,7 @@
   },
   {
    "ad": "Stormborn Helmet 75%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Stormborn Necklace 75%",
