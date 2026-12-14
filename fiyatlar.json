@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T18:15:44.522Z",
+ "guncelleme": "2026-12-14T08:09:08.802Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -109,7 +109,7 @@
   },
   {
    "ad": "Celestial Sword 85%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Chest Lv.1",
@@ -217,11 +217,11 @@
   },
   {
    "ad": "Divine Gloves 100%",
-   "fiyat": "$0.11"
+   "fiyat": "$0.09"
   },
   {
    "ad": "Divine Helmet 100%",
-   "fiyat": "$0.14"
+   "fiyat": "$0.11"
   },
   {
    "ad": "Divine Necklace 100%",
@@ -282,6 +282,10 @@
   {
    "ad": "Eternal Bracelet 95%",
    "fiyat": "$0.52"
+  },
+  {
+   "ad": "Eternal Chestplate 95%",
+   "fiyat": "$0.03"
   },
   {
    "ad": "Eternal Gloves 95%",
@@ -516,8 +520,12 @@
    "fiyat": "$0.03"
   },
   {
+   "ad": "Seraphic Ring 90%",
+   "fiyat": "$0.03"
+  },
+  {
    "ad": "Seraphic Sword 90%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Shadow Boots 50%",
@@ -597,7 +605,7 @@
   },
   {
    "ad": "Stormborn Bracelet 75%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Stormborn Chestplate 75%",
@@ -605,7 +613,7 @@
   },
   {
    "ad": "Stormborn Gloves 75%",
-   "fiyat": "$0.10"
+   "fiyat": "$0.08"
   },
   {
    "ad": "Stormborn Helmet 75%",
@@ -625,7 +633,7 @@
   },
   {
    "ad": "Stormborn Sword 75%",
-   "fiyat": "$0.07"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Sturdy Boots 15%",
