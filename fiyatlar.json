@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-15T05:30:58.036Z",
+ "guncelleme": "2026-12-16T01:59:50.639Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -225,7 +225,7 @@
   },
   {
    "ad": "Divine Necklace 100%",
-   "fiyat": "$2.59"
+   "fiyat": "$2.58"
   },
   {
    "ad": "Divine Pants 100%",
@@ -281,7 +281,7 @@
   },
   {
    "ad": "Eternal Bracelet 95%",
-   "fiyat": "$0.51"
+   "fiyat": "$0.06"
   },
   {
    "ad": "Eternal Chestplate 95%",
@@ -293,15 +293,15 @@
   },
   {
    "ad": "Eternal Helmet 95%",
-   "fiyat": "$0.17"
+   "fiyat": "$0.06"
   },
   {
    "ad": "Eternal Necklace 95%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Eternal Pants 95%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Eternal Ring 95%",
@@ -497,7 +497,7 @@
   },
   {
    "ad": "Seraphic Bracelet 90%",
-   "fiyat": "$0.10"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Seraphic Chestplate 90%",
