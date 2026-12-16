@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T01:59:50.639Z",
+ "guncelleme": "2026-12-16T13:24:28.491Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -277,7 +277,7 @@
   },
   {
    "ad": "Eternal Boots 95%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Eternal Bracelet 95%",
@@ -297,11 +297,11 @@
   },
   {
    "ad": "Eternal Necklace 95%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Eternal Pants 95%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Eternal Ring 95%",
@@ -601,7 +601,7 @@
   },
   {
    "ad": "Stormborn Boots 75%",
-   "fiyat": "$0.07"
+   "fiyat": "$0.12"
   },
   {
    "ad": "Stormborn Bracelet 75%",
@@ -609,7 +609,7 @@
   },
   {
    "ad": "Stormborn Chestplate 75%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Stormborn Gloves 75%",
