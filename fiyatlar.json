@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T23:46:39.567Z",
+ "guncelleme": "2026-12-18T04:26:47.765Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -85,7 +85,7 @@
   },
   {
    "ad": "Celestial Chestplate 85%",
-   "fiyat": "$0.24"
+   "fiyat": "$0.18"
   },
   {
    "ad": "Celestial Gloves 85%",
@@ -97,7 +97,7 @@
   },
   {
    "ad": "Celestial Necklace 85%",
-   "fiyat": "$0.11"
+   "fiyat": "$0.10"
   },
   {
    "ad": "Celestial Pants 85%",
@@ -257,7 +257,7 @@
   },
   {
    "ad": "Dragonforged Helmet 80%",
-   "fiyat": "$0.07"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Dragonforged Necklace 80%",
@@ -293,11 +293,11 @@
   },
   {
    "ad": "Eternal Necklace 95%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Eternal Ring 95%",
-   "fiyat": "$0.14"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Eternal Sword 95%",
@@ -485,7 +485,7 @@
   },
   {
    "ad": "Seraphic Boots 90%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Seraphic Bracelet 90%",
@@ -513,6 +513,10 @@
   },
   {
    "ad": "Seraphic Ring 90%",
+   "fiyat": "$0.03"
+  },
+  {
+   "ad": "Seraphic Sword 90%",
    "fiyat": "$0.03"
   },
   {
