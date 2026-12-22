@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T15:37:35.823Z",
+ "guncelleme": "2026-12-22T21:15:31.048Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -93,7 +93,7 @@
   },
   {
    "ad": "Celestial Helmet 85%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Celestial Necklace 85%",
@@ -217,7 +217,7 @@
   },
   {
    "ad": "Divine Gloves 100%",
-   "fiyat": "$0.12"
+   "fiyat": "$0.11"
   },
   {
    "ad": "Divine Helmet 100%",
@@ -257,7 +257,7 @@
   },
   {
    "ad": "Dragonforged Helmet 80%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Dragonforged Necklace 80%",
@@ -277,11 +277,11 @@
   },
   {
    "ad": "Eternal Boots 95%",
-   "fiyat": "$0.05"
+   "fiyat": "$0.06"
   },
   {
    "ad": "Eternal Bracelet 95%",
-   "fiyat": "$0.52"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Eternal Gloves 95%",
