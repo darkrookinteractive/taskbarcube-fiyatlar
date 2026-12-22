@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T07:48:48.590Z",
+ "guncelleme": "2026-12-22T15:37:35.823Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -294,6 +294,10 @@
   {
    "ad": "Eternal Necklace 95%",
    "fiyat": "$0.06"
+  },
+  {
+   "ad": "Eternal Pants 95%",
+   "fiyat": "$0.04"
   },
   {
    "ad": "Eternal Ring 95%",
