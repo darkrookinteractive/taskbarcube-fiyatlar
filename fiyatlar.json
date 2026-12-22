@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T18:41:58.082Z",
+ "guncelleme": "2026-12-22T01:12:55.313Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -209,19 +209,19 @@
   },
   {
    "ad": "Divine Bracelet 100%",
-   "fiyat": "$0.32"
+   "fiyat": "$0.12"
   },
   {
    "ad": "Divine Chestplate 100%",
-   "fiyat": "$0.18"
+   "fiyat": "$0.10"
   },
   {
    "ad": "Divine Gloves 100%",
-   "fiyat": "$0.15"
+   "fiyat": "$0.12"
   },
   {
    "ad": "Divine Helmet 100%",
-   "fiyat": "$0.15"
+   "fiyat": "$0.09"
   },
   {
    "ad": "Divine Necklace 100%",
@@ -277,7 +277,7 @@
   },
   {
    "ad": "Eternal Boots 95%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Eternal Bracelet 95%",
