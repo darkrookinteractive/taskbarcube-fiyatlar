@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T21:15:31.048Z",
+ "guncelleme": "2026-12-23T01:35:05.674Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -225,7 +225,7 @@
   },
   {
    "ad": "Divine Necklace 100%",
-   "fiyat": "$2.59"
+   "fiyat": "$2.58"
   },
   {
    "ad": "Divine Pants 100%",
@@ -245,7 +245,7 @@
   },
   {
    "ad": "Dragonforged Bracelet 80%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Dragonforged Chestplate 80%",
@@ -269,7 +269,7 @@
   },
   {
    "ad": "Dragonforged Ring 80%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Dragonforged Sword 80%",
@@ -277,7 +277,7 @@
   },
   {
    "ad": "Eternal Boots 95%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Eternal Bracelet 95%",
@@ -305,7 +305,7 @@
   },
   {
    "ad": "Eternal Sword 95%",
-   "fiyat": "$0.76"
+   "fiyat": "$0.77"
   },
   {
    "ad": "Golden Boots 30%",
@@ -325,7 +325,7 @@
   },
   {
    "ad": "Golden Helmet 30%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Golden Necklace 30%",
@@ -493,7 +493,7 @@
   },
   {
    "ad": "Seraphic Bracelet 90%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Seraphic Chestplate 90%",
@@ -685,11 +685,11 @@
   },
   {
    "ad": "Titan Helmet 70%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Titan Necklace 70%",
-   "fiyat": "$0.03"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Titan Pants 70%",
