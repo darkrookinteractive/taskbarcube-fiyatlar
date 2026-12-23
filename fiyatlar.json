@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T08:27:25.166Z",
+ "guncelleme": "2026-12-23T15:56:59.399Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -213,11 +213,11 @@
   },
   {
    "ad": "Divine Chestplate 100%",
-   "fiyat": "$0.10"
+   "fiyat": "$0.09"
   },
   {
    "ad": "Divine Gloves 100%",
-   "fiyat": "$0.11"
+   "fiyat": "$0.10"
   },
   {
    "ad": "Divine Helmet 100%",
@@ -269,7 +269,7 @@
   },
   {
    "ad": "Dragonforged Ring 80%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Dragonforged Sword 80%",
@@ -302,10 +302,6 @@
   {
    "ad": "Eternal Ring 95%",
    "fiyat": "$0.04"
-  },
-  {
-   "ad": "Eternal Sword 95%",
-   "fiyat": "$0.77"
   },
   {
    "ad": "Golden Boots 30%",
@@ -689,7 +685,7 @@
   },
   {
    "ad": "Titan Necklace 70%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Titan Pants 70%",
