@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T16:50:04.105Z",
+ "guncelleme": "2026-12-27T21:16:31.270Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -185,7 +185,7 @@
   },
   {
    "ad": "Crimson Helmet 40%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Crimson Necklace 40%",
@@ -209,7 +209,7 @@
   },
   {
    "ad": "Divine Bracelet 100%",
-   "fiyat": "$0.32"
+   "fiyat": "$0.12"
   },
   {
    "ad": "Divine Chestplate 100%",
@@ -233,7 +233,7 @@
   },
   {
    "ad": "Divine Ring 100%",
-   "fiyat": "$17.14"
+   "fiyat": "$0.12"
   },
   {
    "ad": "Divine Sword 100%",
