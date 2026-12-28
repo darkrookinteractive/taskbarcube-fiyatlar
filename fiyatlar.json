@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T21:16:31.270Z",
+ "guncelleme": "2026-12-28T01:29:41.510Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -85,7 +85,7 @@
   },
   {
    "ad": "Celestial Chestplate 85%",
-   "fiyat": "$0.13"
+   "fiyat": "$0.04"
   },
   {
    "ad": "Celestial Gloves 85%",
@@ -97,7 +97,7 @@
   },
   {
    "ad": "Celestial Necklace 85%",
-   "fiyat": "$0.08"
+   "fiyat": "$0.11"
   },
   {
    "ad": "Celestial Pants 85%",
@@ -605,7 +605,7 @@
   },
   {
    "ad": "Stormborn Gloves 75%",
-   "fiyat": "$0.06"
+   "fiyat": "$0.05"
   },
   {
    "ad": "Stormborn Helmet 75%",
