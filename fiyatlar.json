@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T08:47:11.866Z",
+ "guncelleme": "2026-12-28T19:51:05.919Z",
  "kaynak": "api",
  "tam": true,
  "esyalar": [
@@ -217,7 +217,7 @@
   },
   {
    "ad": "Divine Gloves 100%",
-   "fiyat": "$0.10"
+   "fiyat": "$0.09"
   },
   {
    "ad": "Divine Helmet 100%",
@@ -501,7 +501,7 @@
   },
   {
    "ad": "Seraphic Helmet 90%",
-   "fiyat": "$0.04"
+   "fiyat": "$1.15"
   },
   {
    "ad": "Seraphic Necklace 90%",
@@ -677,7 +677,7 @@
   },
   {
    "ad": "Titan Gloves 70%",
-   "fiyat": "$0.04"
+   "fiyat": "$0.03"
   },
   {
    "ad": "Titan Helmet 70%",
